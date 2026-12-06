@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from "react";
 import axios from "axios";
 
-const WEBHOOK_URL = process.env.REACT_APP_N8N_WEBHOOK_URL || "https://programming-gsm-cut-referred.trycloudflare.com/webhook/portfolio-chat";
+const WEBHOOK_URL = process.env.REACT_APP_N8N_WEBHOOK_URL || "https://events-binary-jersey-brooklyn.trycloudflare.com/webhook/portfolio-chat";
 
 const createSessionId = () => {
   if (window.crypto && window.crypto.randomUUID) return window.crypto.randomUUID();
